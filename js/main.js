@@ -72,3 +72,52 @@ document.querySelectorAll('a[href^="#"]').forEach((link) => {
     });
   });
 });
+
+document.querySelectorAll(".faq-question").forEach((button) => {
+  button.addEventListener("click", () => {
+    const item = button.parentElement;
+    if (!item) return;
+    const wasOpen = item.classList.contains("open");
+    document.querySelectorAll(".faq-item.open").forEach((el) => {
+      el.classList.remove("open");
+    });
+    if (!wasOpen) {
+      item.classList.add("open");
+    }
+  });
+});
+
+(() => {
+  const banner = document.getElementById("cookieBanner");
+  const acceptBtn = document.getElementById("cookieAccept");
+  const declineBtn = document.getElementById("cookieDecline");
+  const settingsBtn = document.getElementById("openCookieSettings");
+
+  if (!banner) return;
+
+  if (!localStorage.getItem("cookieConsent")) {
+    banner.hidden = false;
+  }
+
+  if (acceptBtn) {
+    acceptBtn.addEventListener("click", () => {
+      localStorage.setItem("cookieConsent", "accepted");
+      banner.hidden = true;
+    });
+  }
+
+  if (declineBtn) {
+    declineBtn.addEventListener("click", () => {
+      localStorage.setItem("cookieConsent", "declined");
+      banner.hidden = true;
+    });
+  }
+
+  if (settingsBtn) {
+    settingsBtn.addEventListener("click", () => {
+      localStorage.removeItem("cookieConsent");
+      banner.hidden = false;
+      window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" });
+    });
+  }
+})();

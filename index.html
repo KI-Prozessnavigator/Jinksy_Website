@@ -22,10 +22,10 @@
         <div class="nav-links">
           <a href="#portfolio">Portfolio</a>
           <a href="#styles">Styles</a>
-          <a href="#generator">Generator</a>
-          <a href="#termine">Termine</a>
+          <a href="#prozess">Ablauf</a>
+          <a href="#kontakt">Kontakt</a>
         </div>
-        <a class="btn btn-primary nav-cta" href="#termine">Book Now</a>
+        <a class="btn btn-primary nav-cta" href="#kontakt">Book Now</a>
         <button
           class="icon-button menu-button"
           id="menuButton"
@@ -56,9 +56,8 @@
         <div class="mobile-menu-links">
           <a href="#portfolio">Portfolio</a>
           <a href="#styles">Styles</a>
-          <a href="#generator">Generator</a>
-          <a href="#termine">Termine</a>
-          <a href="#reviews">Reviews</a>
+          <a href="#prozess">Ablauf</a>
+          <a href="#kontakt">Kontakt</a>
         </div>
       </div>
     </header>
@@ -86,31 +85,29 @@
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#portfolio">Arbeiten ansehen</a>
-            <a class="btn btn-ghost" href="#termine">Termin anfragen</a>
-          </div>
-          <div class="scroll-indicator" aria-hidden="true">
-            <svg viewBox="0 0 24 40">
-              <rect x="4" y="2" width="16" height="36" rx="8"></rect>
-              <circle cx="12" cy="12" r="2"></circle>
-            </svg>
+            <a class="btn btn-ghost" href="#kontakt">Termin anfragen</a>
           </div>
         </div>
       </section>
+      <!-- Hero Section Ende -->
 
-      <section class="ticker">
+      <!-- Ticker DIREKT danach, als eigenes Element -->
+      <div class="ticker" aria-hidden="true">
         <div class="ticker-track">
-          <span>
-            FINE LINE · BLACK &amp; GREY · ILLUSTRATIVE · DOTWORK · SCRIPT · CUSTOM
-            DESIGN · COVER-UP
-          </span>
-          <span>
-            FINE LINE · BLACK &amp; GREY · ILLUSTRATIVE · DOTWORK · SCRIPT · CUSTOM
-            DESIGN · COVER-UP
-          </span>
+          <span class="ticker-content">FINE LINE &middot; BLACK &amp; GREY &middot; ILLUSTRATIVE &middot; DOTWORK &middot; SCRIPT &middot; CUSTOM DESIGN &middot; COVER-UP &middot;&nbsp;</span>
+          <span class="ticker-content">FINE LINE &middot; BLACK &amp; GREY &middot; ILLUSTRATIVE &middot; DOTWORK &middot; SCRIPT &middot; CUSTOM DESIGN &middot; COVER-UP &middot;&nbsp;</span>
+          <span class="ticker-content">FINE LINE &middot; BLACK &amp; GREY &middot; ILLUSTRATIVE &middot; DOTWORK &middot; SCRIPT &middot; CUSTOM DESIGN &middot; COVER-UP &middot;&nbsp;</span>
+          <span class="ticker-content">FINE LINE &middot; BLACK &amp; GREY &middot; ILLUSTRATIVE &middot; DOTWORK &middot; SCRIPT &middot; CUSTOM DESIGN &middot; COVER-UP &middot;&nbsp;</span>
         </div>
-      </section>
+      </div>
 
       <section class="section section-alt" id="about">
+        <div class="section-bg-lines" aria-hidden="true">
+          <svg viewBox="0 0 1200 600" preserveAspectRatio="none">
+            <path d="M-50 200 C200 400, 500 100, 800 300 S1100 500, 1300 200" />
+            <path d="M-50 450 C300 250, 600 550, 900 350 S1200 150, 1300 400" />
+          </svg>
+        </div>
         <div class="container">
           <div class="section-header">
             <span class="section-tag">01 — Der Künstler</span>
@@ -118,6 +115,7 @@
           </div>
           <div class="about-grid">
             <div class="about-text">
+              <div class="about-divider"></div>
               <p>
                 Jinksy kombiniert präzise Linien mit ruhiger Komposition. Jedes Motiv
                 entsteht aus einer klaren Idee, verfeinert durch Erfahrung und einen
@@ -142,10 +140,7 @@
                 </div>
               </div>
             </div>
-            <div class="about-images">
-              <div class="image-placeholder"></div>
-              <div class="image-placeholder offset"></div>
-            </div>
+            <div class="about-image"></div>
           </div>
         </div>
       </section>
@@ -159,91 +154,173 @@
           <div class="grid gallery-grid">
             <article class="gallery-card">
               <div class="gallery-media">
-                <svg viewBox="0 0 120 160" aria-hidden="true">
-                  <rect x="8" y="8" width="104" height="144" rx="14"></rect>
-                  <path d="M30 110 L60 60 L90 110"></path>
+                <svg viewBox="0 0 100 100" aria-hidden="true">
+                  <path d="M50 5 C48 30 48 60 50 95"></path>
+                  <path d="M50 20 C38 14 26 20 24 32"></path>
+                  <path d="M44 22 L30 32"></path>
+                  <path d="M50 40 C36 36 26 44 26 56"></path>
+                  <path d="M42 42 L30 54"></path>
+                  <path d="M50 60 C38 58 30 66 32 78"></path>
+                  <path d="M44 62 L34 76"></path>
+                  <path d="M50 24 C62 16 76 20 76 32"></path>
+                  <path d="M56 26 L70 34"></path>
+                  <path d="M50 44 C64 38 78 44 80 58"></path>
+                  <path d="M58 46 L72 56"></path>
+                  <path d="M50 66 C64 62 76 70 74 82"></path>
+                  <path d="M58 68 L70 80"></path>
                 </svg>
               </div>
               <div class="gallery-overlay">
-                <span>Tattoo 01</span>
+                <span>Botanical</span>
               </div>
             </article>
             <article class="gallery-card">
               <div class="gallery-media">
-                <svg viewBox="0 0 120 160" aria-hidden="true">
-                  <rect x="10" y="10" width="100" height="140" rx="16"></rect>
-                  <circle cx="60" cy="80" r="26"></circle>
+                <svg viewBox="0 0 100 100" aria-hidden="true">
+                  <path d="M50 8 A42 42 0 1 1 49.9 8"></path>
+                  <path d="M50 16 A34 34 0 1 1 49.9 16"></path>
+                  <path d="M50 24 A26 26 0 1 1 49.9 24"></path>
+                  <path d="M50 32 A18 18 0 1 1 49.9 32"></path>
+                  <path d="M50 40 A10 10 0 1 1 49.9 40"></path>
+                  <path d="M50 8 L50 92"></path>
+                  <path d="M8 50 L92 50"></path>
+                  <path d="M20 20 L80 80"></path>
+                  <path d="M20 80 L80 20"></path>
+                  <path d="M50 14 L56 26 L70 30"></path>
+                  <path d="M50 14 L44 26 L30 30"></path>
+                  <path d="M50 86 L56 74 L70 70"></path>
+                  <path d="M50 86 L44 74 L30 70"></path>
                 </svg>
               </div>
               <div class="gallery-overlay">
-                <span>Tattoo 02</span>
+                <span>Sacred Geometry</span>
               </div>
             </article>
             <article class="gallery-card">
               <div class="gallery-media">
-                <svg viewBox="0 0 120 160" aria-hidden="true">
-                  <rect x="12" y="12" width="96" height="136" rx="14"></rect>
-                  <path d="M35 120 Q60 40 85 120"></path>
+                <svg viewBox="0 0 100 100" aria-hidden="true">
+                  <path d="M12 70 C24 40 40 90 52 60"></path>
+                  <path d="M52 60 C64 30 80 80 90 50"></path>
+                  <path d="M12 70 C20 78 34 80 46 72"></path>
+                  <path d="M46 72 C58 64 70 64 82 72"></path>
+                  <path d="M18 58 C28 50 36 58 46 48"></path>
+                  <path d="M46 48 C56 36 66 46 76 34"></path>
+                  <path d="M24 44 C32 36 40 40 48 32"></path>
+                  <path d="M48 32 C56 22 66 28 72 18"></path>
+                  <path d="M70 18 L78 22"></path>
+                  <path d="M30 66 L38 62"></path>
+                  <path d="M42 58 L50 54"></path>
+                  <path d="M58 50 L66 46"></path>
+                  <path d="M72 42 L80 38"></path>
                 </svg>
               </div>
               <div class="gallery-overlay">
-                <span>Tattoo 03</span>
+                <span>Snake</span>
               </div>
             </article>
             <article class="gallery-card">
               <div class="gallery-media">
-                <svg viewBox="0 0 120 160" aria-hidden="true">
-                  <rect x="9" y="9" width="102" height="142" rx="16"></rect>
-                  <path d="M35 55 L85 55 L60 105 Z"></path>
+                <svg viewBox="0 0 100 100" aria-hidden="true">
+                  <path d="M28 34 C28 20 38 12 50 12 C62 12 72 20 72 34"></path>
+                  <path d="M28 34 C24 60 28 78 40 86"></path>
+                  <path d="M72 34 C76 60 72 78 60 86"></path>
+                  <path d="M40 86 C42 94 46 96 50 98"></path>
+                  <path d="M60 86 C58 94 54 96 50 98"></path>
+                  <path d="M40 86 L60 86"></path>
+                  <path d="M36 54 C36 46 42 42 48 42 C54 42 60 46 60 54"></path>
+                  <path d="M64 54 C64 46 70 42 76 42 C82 42 88 46 88 54"></path>
+                  <path d="M42 70 L58 70"></path>
+                  <path d="M46 74 L46 82"></path>
+                  <path d="M50 74 L50 82"></path>
+                  <path d="M54 74 L54 82"></path>
                 </svg>
               </div>
               <div class="gallery-overlay">
-                <span>Tattoo 04</span>
+                <span>Skull</span>
               </div>
             </article>
             <article class="gallery-card">
               <div class="gallery-media">
-                <svg viewBox="0 0 120 160" aria-hidden="true">
-                  <rect x="8" y="8" width="104" height="144" rx="14"></rect>
-                  <path d="M40 120 L60 80 L80 120"></path>
+                <svg viewBox="0 0 100 100" aria-hidden="true">
+                  <path d="M50 24 C42 18 32 20 30 32"></path>
+                  <path d="M50 24 C58 18 68 20 70 32"></path>
+                  <path d="M30 32 C26 44 34 56 46 58"></path>
+                  <path d="M70 32 C74 44 66 56 54 58"></path>
+                  <path d="M46 58 C38 64 36 78 46 84"></path>
+                  <path d="M54 58 C62 64 64 78 54 84"></path>
+                  <path d="M46 84 C42 92 48 98 50 98"></path>
+                  <path d="M54 84 C58 92 52 98 50 98"></path>
+                  <path d="M50 24 C48 42 48 60 50 76"></path>
+                  <path d="M44 76 C38 82 36 90 38 98"></path>
+                  <path d="M56 76 C62 82 64 90 62 98"></path>
+                  <path d="M50 76 C58 80 66 80 74 78"></path>
+                  <path d="M50 76 C42 80 34 80 26 78"></path>
+                  <path d="M50 98 L50 100"></path>
                 </svg>
               </div>
               <div class="gallery-overlay">
-                <span>Tattoo 05</span>
+                <span>Rose</span>
               </div>
             </article>
             <article class="gallery-card">
               <div class="gallery-media">
-                <svg viewBox="0 0 120 160" aria-hidden="true">
-                  <rect x="10" y="10" width="100" height="140" rx="16"></rect>
-                  <circle cx="60" cy="70" r="20"></circle>
-                  <circle cx="60" cy="110" r="10"></circle>
+                <svg viewBox="0 0 100 100" aria-hidden="true">
+                  <path d="M50 24 C38 12 24 18 20 34"></path>
+                  <path d="M50 24 C62 12 76 18 80 34"></path>
+                  <path d="M20 34 C16 52 26 66 42 68"></path>
+                  <path d="M80 34 C84 52 74 66 58 68"></path>
+                  <path d="M42 68 C36 80 38 92 48 96"></path>
+                  <path d="M58 68 C64 80 62 92 52 96"></path>
+                  <path d="M50 24 L50 96"></path>
+                  <path d="M30 44 C36 38 44 36 50 38"></path>
+                  <path d="M70 44 C64 38 56 36 50 38"></path>
+                  <path d="M28 58 C34 52 42 50 50 52"></path>
+                  <path d="M72 58 C66 52 58 50 50 52"></path>
+                  <path d="M34 78 C40 74 46 72 50 74"></path>
+                  <path d="M66 78 C60 74 54 72 50 74"></path>
                 </svg>
               </div>
               <div class="gallery-overlay">
-                <span>Tattoo 06</span>
+                <span>Butterfly</span>
               </div>
             </article>
             <article class="gallery-card">
               <div class="gallery-media">
-                <svg viewBox="0 0 120 160" aria-hidden="true">
-                  <rect x="12" y="12" width="96" height="136" rx="14"></rect>
-                  <path d="M40 120 L60 40 L80 120"></path>
+                <svg viewBox="0 0 100 100" aria-hidden="true">
+                  <path d="M66 18 A32 32 0 1 1 38 90"></path>
+                  <path d="M66 18 A22 22 0 1 0 44 86"></path>
+                  <path d="M76 30 L86 26"></path>
+                  <path d="M78 44 L90 44"></path>
+                  <path d="M76 58 L88 62"></path>
+                  <path d="M24 70 L18 82"></path>
+                  <path d="M36 74 L34 88"></path>
+                  <path d="M50 76 L52 92"></path>
+                  <path d="M62 74 L66 88"></path>
+                  <path d="M74 68 L82 78"></path>
                 </svg>
               </div>
               <div class="gallery-overlay">
-                <span>Tattoo 07</span>
+                <span>Crescent Moon</span>
               </div>
             </article>
             <article class="gallery-card">
               <div class="gallery-media">
-                <svg viewBox="0 0 120 160" aria-hidden="true">
-                  <rect x="9" y="9" width="102" height="142" rx="16"></rect>
-                  <path d="M35 120 Q60 80 85 120"></path>
+                <svg viewBox="0 0 100 100" aria-hidden="true">
+                  <path d="M8 40 C24 26 40 24 50 26"></path>
+                  <path d="M92 40 C76 26 60 24 50 26"></path>
+                  <path d="M8 60 C24 74 40 76 50 74"></path>
+                  <path d="M92 60 C76 74 60 76 50 74"></path>
+                  <path d="M18 50 L82 50"></path>
+                  <path d="M24 40 L34 44 L44 40 L54 44 L64 40 L74 44"></path>
+                  <path d="M24 60 L34 56 L44 60 L54 56 L64 60 L74 56"></path>
+                  <path d="M16 44 C28 36 40 34 50 36"></path>
+                  <path d="M84 44 C72 36 60 34 50 36"></path>
+                  <path d="M16 56 C28 64 40 66 50 64"></path>
+                  <path d="M84 56 C72 64 60 66 50 64"></path>
                 </svg>
               </div>
               <div class="gallery-overlay">
-                <span>Tattoo 08</span>
+                <span>Ornamental</span>
               </div>
             </article>
           </div>
@@ -251,6 +328,12 @@
       </section>
 
       <section class="section section-alt" id="styles">
+        <div class="section-bg-lines" aria-hidden="true">
+          <svg viewBox="0 0 1200 600" preserveAspectRatio="none">
+            <path d="M-50 260 C180 60, 420 420, 720 180 S1050 420, 1300 260" />
+            <path d="M-50 520 C260 320, 520 520, 820 280 S1100 120, 1300 420" />
+          </svg>
+        </div>
         <div class="container">
           <div class="section-header">
             <span class="section-tag">03 — Styles</span>
@@ -322,101 +405,178 @@
         </div>
       </section>
 
-      <section class="section" id="generator">
-        <div class="container">
+      <section class="section" id="prozess">
+        <div class="section-bg-lines" aria-hidden="true">
+          <svg viewBox="0 0 1200 600" preserveAspectRatio="none">
+            <path d="M-50 300 C150 100, 400 500, 650 250 S950 450, 1300 200" />
+          </svg>
+        </div>
+        <div class="container" style="position: relative; z-index: 1">
           <div class="section-header">
-            <span class="section-tag">04 — Motiv-Generator</span>
-            <h2>Deine Idee. Erste Skizze.</h2>
+            <span class="section-tag">04 — Ablauf</span>
+            <h2>So läuft's ab</h2>
           </div>
-          <div class="generator">
-            <div class="generator-input">
-              <label for="generatorInput">Dein Stichwort</label>
-              <div class="input-row">
-                <input
-                  type="text"
-                  id="generatorInput"
-                  name="generatorInput"
-                  placeholder="z.B. Rose, Wolf, Kompass"
-                />
-                <button class="btn btn-primary" id="generateButton" type="button">
-                  Generieren
-                </button>
+          <div class="process-grid">
+            <article class="process-card">
+              <span class="process-number">01</span>
+              <div class="process-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48">
+                  <path
+                    d="M10 14 H38 C40 14 42 16 42 18 V30 C42 32 40 34 38 34 H20 L12 40 V34 H10 C8 34 6 32 6 30 V18 C6 16 8 14 10 14 Z"
+                  ></path>
+                  <path d="M14 22 H34"></path>
+                  <path d="M14 26 H28"></path>
+                </svg>
               </div>
-            </div>
-            <div class="generator-output" id="generatorOutput">
-              <div class="generator-loading" id="generatorLoading" hidden>
-                <span>Skizze wird vorbereitet...</span>
+              <h3>Beratung</h3>
+              <p>
+                Du schreibst mir deine Idee per Instagram oder Kontaktformular. Wir
+                besprechen Motiv, Stil, Größe und Platzierung.
+              </p>
+            </article>
+            <article class="process-card">
+              <span class="process-number">02</span>
+              <div class="process-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48">
+                  <path d="M10 34 L34 10 L38 14 L14 38 L8 40 Z"></path>
+                  <path d="M28 16 L32 20"></path>
+                  <path d="M12 36 L16 32"></path>
+                </svg>
               </div>
-              <div class="generator-result" id="generatorResult">
-                <div class="generator-placeholder">
-                  <p>Gib ein Keyword ein und erhalte eine erste Skizze.</p>
-                </div>
+              <h3>Entwurf</h3>
+              <p>
+                Ich erstelle einen individuellen Entwurf basierend auf deiner Idee. Du
+                bekommst eine Vorschau und wir feilen am Detail.
+              </p>
+            </article>
+            <article class="process-card">
+              <span class="process-number">03</span>
+              <div class="process-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48">
+                  <rect x="8" y="12" width="32" height="28" rx="4"></rect>
+                  <path d="M8 20 H40"></path>
+                  <path d="M16 8 V16"></path>
+                  <path d="M32 8 V16"></path>
+                  <path d="M16 26 H24"></path>
+                  <path d="M16 30 H28"></path>
+                </svg>
               </div>
-            </div>
+              <h3>Termin</h3>
+              <p>
+                Wir finden einen passenden Termin. Am Tag selbst erkläre ich dir den
+                Ablauf und bereite alles vor.
+              </p>
+            </article>
+            <article class="process-card">
+              <span class="process-number">04</span>
+              <div class="process-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48">
+                  <path d="M24 6L24 32" stroke-width="2"></path>
+                  <path d="M20 32L28 32"></path>
+                  <path d="M18 36L30 36"></path>
+                  <path d="M22 36L22 44"></path>
+                  <path d="M26 36L26 44"></path>
+                  <circle cx="24" cy="6" r="2" fill="currentColor"></circle>
+                </svg>
+              </div>
+              <h3>Tattoo</h3>
+              <p>
+                Dann geht's los. Saubere Arbeit, entspannte Atmosphäre, ein Ergebnis
+                das bleibt.
+              </p>
+            </article>
           </div>
         </div>
       </section>
 
-      <section class="section section-alt" id="termine">
-        <div class="container">
+      <section class="section section-alt" id="kontakt">
+        <div class="section-bg-lines" aria-hidden="true">
+          <svg viewBox="0 0 1200 600" preserveAspectRatio="none">
+            <path d="M-50 150 C200 350, 450 50, 700 300 S1000 100, 1300 350" />
+            <path d="M-50 500 C250 300, 500 450, 750 200 S1050 400, 1300 250" />
+          </svg>
+        </div>
+        <div class="container" style="position: relative; z-index: 1">
           <div class="section-header">
-            <span class="section-tag">05 — Termine</span>
-            <h2>Freie Slots</h2>
+            <span class="section-tag">05 — Kontakt</span>
+            <h2>Schreib mir</h2>
           </div>
-          <div class="booking">
-            <div class="booking-days" role="group" aria-label="Wochentage auswählen">
-              <button class="day-button" type="button" data-day="Mo">Mo</button>
-              <button class="day-button" type="button" data-day="Di">Di</button>
-              <button class="day-button" type="button" data-day="Mi">Mi</button>
-              <button class="day-button" type="button" data-day="Do">Do</button>
-              <button class="day-button" type="button" data-day="Fr">Fr</button>
-              <button class="day-button" type="button" data-day="Sa">Sa</button>
-            </div>
-            <div class="booking-slots">
-              <div class="slot-grid" id="slotGrid"></div>
-              <p class="slot-hint" id="slotHint">
-                Wähle zuerst einen Tag, um freie Slots zu sehen.
+          <div class="contact-grid">
+            <div class="contact-info">
+              <p class="contact-intro">
+                Du hast eine Idee? Lass uns reden. Schreib mir über das Formular oder
+                direkt per Instagram — ich melde mich innerhalb von 24h.
               </p>
+              <div class="contact-details">
+                <div class="contact-item">
+                  <span class="contact-label">E-Mail</span>
+                  <a href="mailto:info@jinksytattoo.de">info@jinksytattoo.de</a>
+                </div>
+                <div class="contact-item">
+                  <span class="contact-label">Telefon</span>
+                  <a href="tel:+49123456789">+49 123 456 789</a>
+                </div>
+                <div class="contact-item">
+                  <span class="contact-label">Instagram</span>
+                  <a href="https://www.instagram.com/jinksytattoo/" target="_blank" rel="noopener noreferrer">@jinksytattoo</a>
+                </div>
+                <div class="contact-item">
+                  <span class="contact-label">Zeiten</span>
+                  <span>Mo–Fr 10–19 Uhr / Sa 11–17 Uhr</span>
+                </div>
+                <div class="contact-item">
+                  <span class="contact-label">Adresse</span>
+                  <span>Musterstraße 12<br />12345 Musterstadt</span>
+                </div>
+              </div>
             </div>
-            <div class="booking-form">
-              <h3>Termin anfragen</h3>
-              <p class="selected-slot" id="selectedSlot">Kein Slot ausgewählt</p>
-              <form id="bookingForm">
-                <input type="hidden" id="selectedDay" name="selectedDay" />
-                <input type="hidden" id="selectedTime" name="selectedTime" />
-                <div class="form-row">
-                  <label for="bookingName">Name*</label>
-                  <input type="text" id="bookingName" name="bookingName" required />
-                </div>
-                <div class="form-row">
-                  <label for="bookingEmail">E-Mail*</label>
-                  <input type="email" id="bookingEmail" name="bookingEmail" required />
-                </div>
-                <div class="form-row">
-                  <label for="bookingPhone">Telefon</label>
-                  <input type="tel" id="bookingPhone" name="bookingPhone" />
-                </div>
-                <div class="form-row">
-                  <label for="bookingIdea">Tattoo-Idee</label>
-                  <textarea id="bookingIdea" name="bookingIdea" rows="3"></textarea>
-                </div>
-                <div class="form-row">
-                  <label for="bookingStyle">Style</label>
-                  <select id="bookingStyle" name="bookingStyle">
-                    <option>Fine Line</option>
-                    <option>Black &amp; Grey</option>
-                    <option>Illustrative</option>
-                    <option>Dotwork</option>
-                    <option>Script / Lettering</option>
-                    <option>Custom Design</option>
-                  </select>
-                </div>
-                <button class="btn btn-primary" type="submit">Anfrage senden</button>
-                <p class="form-success" id="bookingSuccess" hidden>
-                  Danke! Deine Anfrage ist eingegangen. Wir melden uns zeitnah.
-                </p>
-              </form>
-            </div>
+            <form
+              class="contact-form"
+              id="contactForm"
+              action="https://formspree.io/f/PLATZHALTER"
+              method="POST"
+            >
+              <div class="form-field">
+                <label for="contactName">Name *</label>
+                <input
+                  type="text"
+                  id="contactName"
+                  name="name"
+                  required
+                  placeholder="Dein Name"
+                />
+              </div>
+              <div class="form-field">
+                <label for="contactEmail">E-Mail *</label>
+                <input
+                  type="email"
+                  id="contactEmail"
+                  name="email"
+                  required
+                  placeholder="deine@email.de"
+                />
+              </div>
+              <div class="form-field">
+                <label for="contactPhone">Telefon</label>
+                <input type="tel" id="contactPhone" name="phone" placeholder="+49..." />
+              </div>
+              <div class="form-field">
+                <label for="contactMessage">Nachricht *</label>
+                <textarea
+                  id="contactMessage"
+                  name="message"
+                  rows="5"
+                  required
+                  placeholder="Beschreibe deine Tattoo-Idee, gewünschten Stil und ungefähre Größe..."
+                ></textarea>
+              </div>
+              <button class="btn btn-primary btn-full" type="submit">
+                Nachricht senden
+              </button>
+              <p class="form-success" id="contactSuccess" hidden>
+                Nachricht gesendet! Ich melde mich innerhalb von 24h bei dir.
+              </p>
+            </form>
           </div>
         </div>
       </section>
@@ -455,51 +615,205 @@
           </div>
         </div>
       </section>
+
+      <section class="section" id="faq">
+        <div class="section-bg-lines" aria-hidden="true">
+          <svg viewBox="0 0 1200 600" preserveAspectRatio="none">
+            <path d="M-50 250 C200 450, 500 150, 800 350 S1100 100, 1300 300"></path>
+          </svg>
+        </div>
+        <div class="container" style="position: relative; z-index: 1">
+          <div class="section-header">
+            <span class="section-tag">07 — FAQ</span>
+            <h2>Häufige Fragen</h2>
+          </div>
+          <div class="faq-list">
+            <div class="faq-item">
+              <button class="faq-question" type="button">
+                Wie läuft ein Termin bei dir ab?
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Wir starten mit einem kurzen Vorgespräch, dann übertrage ich das Motiv
+                  als Stencil auf die Haut. Du kannst die Position und Größe nochmal
+                  prüfen bevor es losgeht. Je nach Größe dauert eine Session zwischen 1
+                  und 5 Stunden.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" type="button">
+                Muss ich schon eine fertige Idee haben?
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Nein, du brauchst keine fertige Vorlage. Eine grobe Idee oder
+                  Referenzbilder reichen völlig. Den Rest entwickeln wir gemeinsam —
+                  dafür bin ich da.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" type="button">
+                Was kostet ein Tattoo bei dir?
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Der Preis hängt von Größe, Detail und Aufwand ab. Kleine Motive starten
+                  ab ca. 80–120€, größere Arbeiten werden nach Stundensatz berechnet.
+                  Schreib mir einfach deine Idee und ich gebe dir eine Einschätzung.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" type="button">
+                Wie pflege ich mein frisches Tattoo?
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Du bekommst von mir eine ausführliche Pflegeanleitung nach dem Termin.
+                  Grundsätzlich: Folie nach 2–4 Stunden abnehmen, sanft waschen, dünn
+                  eincremen und 2 Wochen nicht schwimmen, keine Sauna, kein Sonnenbad.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" type="button">
+                Tut Tätowieren sehr weh?
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Das Schmerzempfinden ist bei jedem anders. Die meisten beschreiben es
+                  als ein Kratzen oder Brennen. Empfindliche Stellen wie Rippen oder
+                  Ellenbogen sind intensiver, Oberarm oder Wade eher entspannt.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" type="button">
+                Kann ich mein bestehendes Tattoo covern lassen?
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Ja, Cover-Ups sind möglich. Schick mir ein Foto von deinem bestehenden
+                  Tattoo und ich sage dir ehrlich, was machbar ist und welche Motive sich
+                  dafür eignen.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" type="button">
+                Wie lange vorher muss ich einen Termin buchen?
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Je nach Auslastung 2–6 Wochen vorher. Für größere Projekte wie Sleeves
+                  empfehle ich, früh anzufragen. Für kleinere Motive finden wir oft auch
+                  kurzfristig einen Slot.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" type="button">
+                Verwendest du vegane Tinte?
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Ja, ich arbeite ausschließlich mit veganen, zertifizierten Farben die
+                  den EU-Richtlinien entsprechen. Alle Materialien sind steril und
+                  werden nur einmal verwendet.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" type="button">
+                Kann ich eine Begleitperson mitbringen?
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Klar, eine Person ist willkommen. Bei größeren Sessions bitte vorher
+                  kurz Bescheid geben, damit genug Platz ist.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
 
     <footer class="site-footer">
-      <div class="container footer-grid">
-        <div class="footer-brand">
-          <div class="logo">
-            <span class="logo-main">JINKSY</span>
-            <span class="logo-sub">TATTOO</span>
+      <div class="container">
+        <div class="footer-main">
+          <div class="footer-brand">
+            <div class="logo">
+              <span class="logo-main">JINKSY</span>
+              <span class="logo-sub">TATTOO</span>
+            </div>
+            <p>
+              Custom Tattoo Art — Black &amp; Grey, Fine Line, Illustrative. Jedes Stück
+              ein Unikat.
+            </p>
+            <div class="footer-socials">
+              <a href="https://www.instagram.com/jinksytattoo/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none">
+                  <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"></rect>
+                  <circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="1.5"></circle>
+                  <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"></circle>
+                </svg>
+              </a>
+              <a href="https://www.tiktok.com/@jinksytattoo" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none">
+                  <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </a>
+            </div>
           </div>
-          <p>Individuelle Tattoos mit Fokus auf klare Linien und ruhige Komposition.</p>
-        </div>
-        <div class="footer-col">
-          <span class="footer-label">Kontakt</span>
-          <p>hello@jinksy.tattoo</p>
-          <p>+49 000 000000</p>
-        </div>
-        <div class="footer-col">
-          <span class="footer-label">Zeiten</span>
-          <p>Mo - Fr: 10:00 - 18:00</p>
-          <p>Sa: 10:00 - 15:00</p>
-        </div>
-        <div class="footer-col">
-          <span class="footer-label">Social</span>
-          <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer"
-            >Instagram</a
-          >
-          <a href="https://www.pinterest.com" target="_blank" rel="noopener noreferrer"
-            >Pinterest</a
-          >
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <div class="container">
-          <p>© 2026 Jinksy Tattoo. Alle Rechte vorbehalten.</p>
-          <div class="footer-links">
-            <a href="impressum.html">Impressum</a>
+          <div class="footer-col">
+            <h4 class="footer-label">Kontakt</h4>
+            <a href="mailto:info@jinksytattoo.de">info@jinksytattoo.de</a>
+            <a href="tel:+49123456789">+49 123 456 789</a>
+            <p>Musterstraße 12</p>
+            <p>12345 Musterstadt</p>
+          </div>
+          <div class="footer-col">
+            <h4 class="footer-label">Zeiten</h4>
+            <p>Mo – Fr: 10 – 19 Uhr</p>
+            <p>Sa: 11 – 17 Uhr</p>
+            <p>So: Geschlossen</p>
+          </div>
+          <div class="footer-col">
+            <h4 class="footer-label">Rechtliches</h4>
             <a href="datenschutz.html">Datenschutz</a>
+            <a href="impressum.html">Impressum</a>
+            <a href="agb.html">AGB</a>
+            <a href="barrierefreiheit.html">Barrierefreiheit</a>
+            <button class="footer-cookie-btn" id="openCookieSettings">
+              Cookie-Einstellungen
+            </button>
           </div>
+        </div>
+        <div class="footer-divider"></div>
+        <div class="footer-bottom">
+          <p class="footer-copy">© 2026 Jinksy Tattoo. Alle Rechte vorbehalten.</p>
         </div>
       </div>
     </footer>
 
+    <div class="cookie-banner" id="cookieBanner" hidden>
+      <div class="cookie-content">
+        <p>
+          Diese Website nutzt Cookies für die grundlegende Funktion. Kein Tracking, kein
+          Marketing.
+        </p>
+        <div class="cookie-actions">
+          <button class="btn btn-primary btn-sm" id="cookieAccept">Akzeptieren</button>
+          <button class="btn btn-ghost btn-sm" id="cookieDecline">Ablehnen</button>
+        </div>
+      </div>
+    </div>
+
     <script src="js/main.js"></script>
     <script src="js/hero.js"></script>
-    <script src="js/generator.js"></script>
-    <script src="js/booking.js"></script>
+    <script src="js/contact.js"></script>
   </body>
 </html>
