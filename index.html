@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jinksy Tattoo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <nav class="nav container" aria-label="Hauptnavigation">
+        <a class="logo" href="#top" aria-label="Jinksy Tattoo Startseite">
+          <span class="logo-main">JINKSY</span>
+          <span class="logo-sub">TATTOO</span>
+        </a>
+        <div class="nav-links">
+          <a href="#portfolio">Portfolio</a>
+          <a href="#styles">Styles</a>
+          <a href="#generator">Generator</a>
+          <a href="#termine">Termine</a>
+        </div>
+        <a class="btn btn-primary nav-cta" href="#termine">Book Now</a>
+        <button
+          class="icon-button menu-button"
+          id="menuButton"
+          type="button"
+          aria-label="Menü öffnen"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="6" width="18" height="2" rx="1"></rect>
+            <rect x="3" y="11" width="18" height="2" rx="1"></rect>
+            <rect x="3" y="16" width="18" height="2" rx="1"></rect>
+          </svg>
+        </button>
+      </nav>
+      <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <button
+          class="icon-button menu-close"
+          id="menuClose"
+          type="button"
+          aria-label="Menü schließen"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <line x1="5" y1="5" x2="19" y2="19"></line>
+            <line x1="19" y1="5" x2="5" y2="19"></line>
+          </svg>
+        </button>
+        <div class="mobile-menu-links">
+          <a href="#portfolio">Portfolio</a>
+          <a href="#styles">Styles</a>
+          <a href="#generator">Generator</a>
+          <a href="#termine">Termine</a>
+          <a href="#reviews">Reviews</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section" id="hero">
+        <div class="hero-bg" aria-hidden="true">
+          <svg viewBox="0 0 800 400" preserveAspectRatio="none">
+            <path d="M20 320 C 200 120, 400 520, 780 160" />
+            <path d="M10 100 C 220 260, 420 40, 790 280" />
+          </svg>
+        </div>
+        <div class="container hero-content">
+          <div class="badge">
+            <span class="pulse-dot"></span>
+            <span>ACCEPTING NEW CLIENTS</span>
+          </div>
+          <h1 class="hero-title" aria-live="polite">
+            <span class="hero-line" id="heroLine1">Ink that</span>
+            <span class="hero-line hero-accent" id="heroLine2">speaks.</span>
+          </h1>
+          <p class="hero-subline">
+            Saubere Linien. Durchdachte Kompositionen. Black &amp; Grey, Fine Line,
+            Illustrative — jedes Stück ein Unikat von Jinksy.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#portfolio">Arbeiten ansehen</a>
+            <a class="btn btn-ghost" href="#termine">Termin anfragen</a>
+          </div>
+          <div class="scroll-indicator" aria-hidden="true">
+            <svg viewBox="0 0 24 40">
+              <rect x="4" y="2" width="16" height="36" rx="8"></rect>
+              <circle cx="12" cy="12" r="2"></circle>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <section class="ticker">
+        <div class="ticker-track">
+          <span>
+            FINE LINE · BLACK &amp; GREY · ILLUSTRATIVE · DOTWORK · SCRIPT · CUSTOM
+            DESIGN · COVER-UP
+          </span>
+          <span>
+            FINE LINE · BLACK &amp; GREY · ILLUSTRATIVE · DOTWORK · SCRIPT · CUSTOM
+            DESIGN · COVER-UP
+          </span>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="about">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">01 — Der Künstler</span>
+            <h2>Clean lines, bold vision.</h2>
+          </div>
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                Jinksy kombiniert präzise Linien mit ruhiger Komposition. Jedes Motiv
+                entsteht aus einer klaren Idee, verfeinert durch Erfahrung und einen
+                kompromisslosen Blick für Details.
+              </p>
+              <p>
+                Von feinsten Linien bis zu dunklen Schattierungen: die Arbeiten sind
+                maßgeschneidert, technisch sauber und immer nah an deiner Geschichte.
+              </p>
+              <div class="stats">
+                <div class="stat">
+                  <h3>500+</h3>
+                  <p>TATTOOS</p>
+                </div>
+                <div class="stat">
+                  <h3>5.0</h3>
+                  <p>GOOGLE ★</p>
+                </div>
+                <div class="stat">
+                  <h3>100%</h3>
+                  <p>CUSTOM</p>
+                </div>
+              </div>
+            </div>
+            <div class="about-images">
+              <div class="image-placeholder"></div>
+              <div class="image-placeholder offset"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="portfolio">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">02 — Portfolio</span>
+            <h2>Aktuelle Arbeiten</h2>
+          </div>
+          <div class="grid gallery-grid">
+            <article class="gallery-card">
+              <div class="gallery-media">
+                <svg viewBox="0 0 120 160" aria-hidden="true">
+                  <rect x="8" y="8" width="104" height="144" rx="14"></rect>
+                  <path d="M30 110 L60 60 L90 110"></path>
+                </svg>
+              </div>
+              <div class="gallery-overlay">
+                <span>Tattoo 01</span>
+              </div>
+            </article>
+            <article class="gallery-card">
+              <div class="gallery-media">
+                <svg viewBox="0 0 120 160" aria-hidden="true">
+                  <rect x="10" y="10" width="100" height="140" rx="16"></rect>
+                  <circle cx="60" cy="80" r="26"></circle>
+                </svg>
+              </div>
+              <div class="gallery-overlay">
+                <span>Tattoo 02</span>
+              </div>
+            </article>
+            <article class="gallery-card">
+              <div class="gallery-media">
+                <svg viewBox="0 0 120 160" aria-hidden="true">
+                  <rect x="12" y="12" width="96" height="136" rx="14"></rect>
+                  <path d="M35 120 Q60 40 85 120"></path>
+                </svg>
+              </div>
+              <div class="gallery-overlay">
+                <span>Tattoo 03</span>
+              </div>
+            </article>
+            <article class="gallery-card">
+              <div class="gallery-media">
+                <svg viewBox="0 0 120 160" aria-hidden="true">
+                  <rect x="9" y="9" width="102" height="142" rx="16"></rect>
+                  <path d="M35 55 L85 55 L60 105 Z"></path>
+                </svg>
+              </div>
+              <div class="gallery-overlay">
+                <span>Tattoo 04</span>
+              </div>
+            </article>
+            <article class="gallery-card">
+              <div class="gallery-media">
+                <svg viewBox="0 0 120 160" aria-hidden="true">
+                  <rect x="8" y="8" width="104" height="144" rx="14"></rect>
+                  <path d="M40 120 L60 80 L80 120"></path>
+                </svg>
+              </div>
+              <div class="gallery-overlay">
+                <span>Tattoo 05</span>
+              </div>
+            </article>
+            <article class="gallery-card">
+              <div class="gallery-media">
+                <svg viewBox="0 0 120 160" aria-hidden="true">
+                  <rect x="10" y="10" width="100" height="140" rx="16"></rect>
+                  <circle cx="60" cy="70" r="20"></circle>
+                  <circle cx="60" cy="110" r="10"></circle>
+                </svg>
+              </div>
+              <div class="gallery-overlay">
+                <span>Tattoo 06</span>
+              </div>
+            </article>
+            <article class="gallery-card">
+              <div class="gallery-media">
+                <svg viewBox="0 0 120 160" aria-hidden="true">
+                  <rect x="12" y="12" width="96" height="136" rx="14"></rect>
+                  <path d="M40 120 L60 40 L80 120"></path>
+                </svg>
+              </div>
+              <div class="gallery-overlay">
+                <span>Tattoo 07</span>
+              </div>
+            </article>
+            <article class="gallery-card">
+              <div class="gallery-media">
+                <svg viewBox="0 0 120 160" aria-hidden="true">
+                  <rect x="9" y="9" width="102" height="142" rx="16"></rect>
+                  <path d="M35 120 Q60 80 85 120"></path>
+                </svg>
+              </div>
+              <div class="gallery-overlay">
+                <span>Tattoo 08</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="styles">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">03 — Styles</span>
+            <h2>Was ich mache</h2>
+          </div>
+          <div class="grid styles-grid">
+            <article class="style-card">
+              <div class="style-icon">
+                <svg viewBox="0 0 48 48" aria-hidden="true">
+                  <path d="M8 24 L40 24"></path>
+                  <circle cx="24" cy="24" r="8"></circle>
+                </svg>
+              </div>
+              <h3>Fine Line</h3>
+              <p>Leichte Linien, klare Struktur.</p>
+            </article>
+            <article class="style-card">
+              <div class="style-icon">
+                <svg viewBox="0 0 48 48" aria-hidden="true">
+                  <path d="M12 36 L36 12"></path>
+                  <path d="M12 12 L36 36"></path>
+                </svg>
+              </div>
+              <h3>Black &amp; Grey</h3>
+              <p>Weiche Übergänge, satte Kontraste.</p>
+            </article>
+            <article class="style-card">
+              <div class="style-icon">
+                <svg viewBox="0 0 48 48" aria-hidden="true">
+                  <path d="M8 30 Q24 6 40 30"></path>
+                  <circle cx="24" cy="30" r="6"></circle>
+                </svg>
+              </div>
+              <h3>Illustrative</h3>
+              <p>Zeichnerische Details mit Haltung.</p>
+            </article>
+            <article class="style-card">
+              <div class="style-icon">
+                <svg viewBox="0 0 48 48" aria-hidden="true">
+                  <circle cx="16" cy="16" r="3"></circle>
+                  <circle cx="32" cy="16" r="3"></circle>
+                  <circle cx="16" cy="32" r="3"></circle>
+                  <circle cx="32" cy="32" r="3"></circle>
+                </svg>
+              </div>
+              <h3>Dotwork</h3>
+              <p>Struktur aus Punkten und Dichte.</p>
+            </article>
+            <article class="style-card">
+              <div class="style-icon">
+                <svg viewBox="0 0 48 48" aria-hidden="true">
+                  <path d="M8 28 Q24 12 40 28"></path>
+                  <path d="M10 34 L38 34"></path>
+                </svg>
+              </div>
+              <h3>Script / Lettering</h3>
+              <p>Handschriftlich, präzise, elegant.</p>
+            </article>
+            <article class="style-card">
+              <div class="style-icon">
+                <svg viewBox="0 0 48 48" aria-hidden="true">
+                  <rect x="12" y="12" width="24" height="24" rx="6"></rect>
+                </svg>
+              </div>
+              <h3>Custom Design</h3>
+              <p>Individuell, von der Idee bis zur Umsetzung.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="generator">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">04 — Motiv-Generator</span>
+            <h2>Deine Idee. Erste Skizze.</h2>
+          </div>
+          <div class="generator">
+            <div class="generator-input">
+              <label for="generatorInput">Dein Stichwort</label>
+              <div class="input-row">
+                <input
+                  type="text"
+                  id="generatorInput"
+                  name="generatorInput"
+                  placeholder="z.B. Rose, Wolf, Kompass"
+                />
+                <button class="btn btn-primary" id="generateButton" type="button">
+                  Generieren
+                </button>
+              </div>
+            </div>
+            <div class="generator-output" id="generatorOutput">
+              <div class="generator-loading" id="generatorLoading" hidden>
+                <span>Skizze wird vorbereitet...</span>
+              </div>
+              <div class="generator-result" id="generatorResult">
+                <div class="generator-placeholder">
+                  <p>Gib ein Keyword ein und erhalte eine erste Skizze.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="termine">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">05 — Termine</span>
+            <h2>Freie Slots</h2>
+          </div>
+          <div class="booking">
+            <div class="booking-days" role="group" aria-label="Wochentage auswählen">
+              <button class="day-button" type="button" data-day="Mo">Mo</button>
+              <button class="day-button" type="button" data-day="Di">Di</button>
+              <button class="day-button" type="button" data-day="Mi">Mi</button>
+              <button class="day-button" type="button" data-day="Do">Do</button>
+              <button class="day-button" type="button" data-day="Fr">Fr</button>
+              <button class="day-button" type="button" data-day="Sa">Sa</button>
+            </div>
+            <div class="booking-slots">
+              <div class="slot-grid" id="slotGrid"></div>
+              <p class="slot-hint" id="slotHint">
+                Wähle zuerst einen Tag, um freie Slots zu sehen.
+              </p>
+            </div>
+            <div class="booking-form">
+              <h3>Termin anfragen</h3>
+              <p class="selected-slot" id="selectedSlot">Kein Slot ausgewählt</p>
+              <form id="bookingForm">
+                <input type="hidden" id="selectedDay" name="selectedDay" />
+                <input type="hidden" id="selectedTime" name="selectedTime" />
+                <div class="form-row">
+                  <label for="bookingName">Name*</label>
+                  <input type="text" id="bookingName" name="bookingName" required />
+                </div>
+                <div class="form-row">
+                  <label for="bookingEmail">E-Mail*</label>
+                  <input type="email" id="bookingEmail" name="bookingEmail" required />
+                </div>
+                <div class="form-row">
+                  <label for="bookingPhone">Telefon</label>
+                  <input type="tel" id="bookingPhone" name="bookingPhone" />
+                </div>
+                <div class="form-row">
+                  <label for="bookingIdea">Tattoo-Idee</label>
+                  <textarea id="bookingIdea" name="bookingIdea" rows="3"></textarea>
+                </div>
+                <div class="form-row">
+                  <label for="bookingStyle">Style</label>
+                  <select id="bookingStyle" name="bookingStyle">
+                    <option>Fine Line</option>
+                    <option>Black &amp; Grey</option>
+                    <option>Illustrative</option>
+                    <option>Dotwork</option>
+                    <option>Script / Lettering</option>
+                    <option>Custom Design</option>
+                  </select>
+                </div>
+                <button class="btn btn-primary" type="submit">Anfrage senden</button>
+                <p class="form-success" id="bookingSuccess" hidden>
+                  Danke! Deine Anfrage ist eingegangen. Wir melden uns zeitnah.
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="reviews">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">06 — Reviews</span>
+            <h2>Was Kunden sagen</h2>
+          </div>
+          <div class="grid reviews-grid">
+            <article class="review-card">
+              <div class="stars">★★★★★</div>
+              <p>
+                Super ruhiger Ablauf, perfekte Linien und ein Ergebnis, das meine
+                Erwartungen übertrifft.
+              </p>
+              <h3>Laura M.</h3>
+            </article>
+            <article class="review-card">
+              <div class="stars">★★★★★</div>
+              <p>
+                Feines Black &amp; Grey mit viel Tiefe. Jinksy nimmt sich Zeit und
+                trifft genau den Stil.
+              </p>
+              <h3>Tom K.</h3>
+            </article>
+            <article class="review-card">
+              <div class="stars">★★★★★</div>
+              <p>
+                Meine Idee wurde sauber umgesetzt. Tolle Beratung und sehr entspanntes
+                Studio.
+              </p>
+              <h3>Sarah B.</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <span class="logo-main">JINKSY</span>
+            <span class="logo-sub">TATTOO</span>
+          </div>
+          <p>Individuelle Tattoos mit Fokus auf klare Linien und ruhige Komposition.</p>
+        </div>
+        <div class="footer-col">
+          <span class="footer-label">Kontakt</span>
+          <p>hello@jinksy.tattoo</p>
+          <p>+49 000 000000</p>
+        </div>
+        <div class="footer-col">
+          <span class="footer-label">Zeiten</span>
+          <p>Mo - Fr: 10:00 - 18:00</p>
+          <p>Sa: 10:00 - 15:00</p>
+        </div>
+        <div class="footer-col">
+          <span class="footer-label">Social</span>
+          <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer"
+            >Instagram</a
+          >
+          <a href="https://www.pinterest.com" target="_blank" rel="noopener noreferrer"
+            >Pinterest</a
+          >
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container">
+          <p>© 2026 Jinksy Tattoo. Alle Rechte vorbehalten.</p>
+          <div class="footer-links">
+            <a href="impressum.html">Impressum</a>
+            <a href="datenschutz.html">Datenschutz</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/hero.js"></script>
+    <script src="js/generator.js"></script>
+    <script src="js/booking.js"></script>
+  </body>
+</html>
